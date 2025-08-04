@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "music-pwa",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
